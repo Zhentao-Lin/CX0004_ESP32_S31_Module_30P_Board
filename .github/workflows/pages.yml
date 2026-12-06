@@ -1,0 +1,37 @@
+name: Deploy tutorial Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build tutorial site
+        run: |
+          python -m pip install --disable-pip-version-check markdown
+          python "04.教程/build_html.py"
+          cp "06.Picture/CX0004-Pinout-V1.0_preview.png" "04.教程/assets/CX0004-Pinout-V1.0_preview.png"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: 04.教程
+      - uses: actions/deploy-pages@v4
+        id: deployment
