@@ -13,6 +13,7 @@ from markdown.extensions.tables import TableExtension
 ROOT = Path(__file__).resolve().parent
 REPO_ROOT = ROOT.parent
 GITHUB_REPO_URL = "https://github.com/Zhentao-Lin/CX0004_ESP32_S31_Module_30P_Board"
+TAOBAO_BUY_URL = "https://item.taobao.com/item.htm?id=1105811917676&skuId=6329826946658"
 PINOUT_FILENAME = "CX0004-Pinout-V1.0_preview.png"
 PINOUT_SRC = REPO_ROOT / "06.Picture" / PINOUT_FILENAME
 PINOUT_ASSET = ROOT / "assets" / PINOUT_FILENAME
@@ -84,6 +85,7 @@ def nav_html(prev_href: str | None, prev_label: str, next_href: str | None, next
     <div class="nav-center">
       <a class="nav-pill nav-pill-primary" href="index.html">教程目录</a>
       <a class="nav-pill" href="{GITHUB_REPO_URL}">仓库说明</a>
+      <a class="nav-pill" href="{html.escape(TAOBAO_BUY_URL)}" target="_blank" rel="noopener">淘宝链接</a>
     </div>
     <div class="nav-next">{nxt}</div>
   </div>
