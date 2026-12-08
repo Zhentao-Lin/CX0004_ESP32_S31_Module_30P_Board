@@ -4,6 +4,10 @@
 
 **CX 产品教程站（总目录）：** [CX_Product_Tutorials](https://zhentao-lin.github.io/CX_Product_Tutorials/) → 产品 **CX0004 ESP32-S31 Module 30P**（概述 + 本章外链索引）。
 
+**GitHub 仓库：** [Zhentao-Lin/CX0004_ESP32_S31_Module_30P_Board](https://github.com/Zhentao-Lin/CX0004_ESP32_S31_Module_30P_Board)
+
+**购买（国内用户）：** [https://item.taobao.com/item.htm?id=1105811917676&skuId=6329826946658](https://item.taobao.com/item.htm?id=1105811917676&skuId=6329826946658)
+
 ![CX0004 板卡引脚图](06.Picture/CX0004-Pinout-V1.0_preview.png)
 
 板卡实物预览见 [CX0004_Board_preview.png](06.Picture/CX0004_Board_preview.png)。排针编号、电源/地、USB 口与板载外设 GPIO 以引脚图为准（高清原图：[06.Picture/CX0004-Pinout-V1.0_preview.png](06.Picture/CX0004-Pinout-V1.0_preview.png)）。下方 **板级引脚** 表为教程示例中常用的固定引脚，若与实物不符请以引脚图与原理图为准。
